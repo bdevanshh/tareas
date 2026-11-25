@@ -178,3 +178,17 @@ LocalStack has been removed. SeaweedFS provides S3 on port 8333 and creates the
 - **Import Aliases**: Use `#/` for imports (e.g. `#/components/...`). The codebase
   already uses `#/`; `@/` also resolves via `tsconfig.json` paths but prefer `#/`.
 - **Styling**: Tailwind CSS with shadcn/ui components & Huge Icons
+
+## Agent skills
+
+### Issue tracker
+
+Issues live as GitHub issues in `bdevanshh/tareas`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five state roles (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`), mapped one-to-one. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout: a root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md`.
